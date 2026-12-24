@@ -1,0 +1,5 @@
+.tmp/
+*.log
+*.h264
+*.h265
+.DS_Store
